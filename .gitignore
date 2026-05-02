@@ -1,0 +1,21 @@
+# Python Çıktıları
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Sanal Ortam (Virtual Environment)
+venv/
+env/
+.env
+
+# Devasa Veri Dosyaları ve Tensörler (ASLA GITHUB'A ATILMAMALI)
+data/
+*.csv
+*.npy
+
+# VS Code Ayarları
+.vscode/
+
+# Arşiv
+arsiv/
